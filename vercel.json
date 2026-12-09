@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/ascii-portrait/index.html" },
+    { "source": "/:path((?!ascii-portrait/).*)", "destination": "/ascii-portrait/:path" }
+  ]
+}
